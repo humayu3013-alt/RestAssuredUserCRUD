@@ -1,0 +1,7 @@
+<suite name="APISuite">
+    <test name="UserAPITests">
+        <classes>
+            <class name="tests.UserTests"/>
+        </classes>
+    </test>
+</suite>
